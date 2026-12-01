@@ -1,9 +1,9 @@
 {
   "invoice": {
-    "prefix": "INV-",
-    "start_number": 1,
-    "next_number": 4,
-    "padding": 4
+    "prefix": "MWV",
+    "start_number": 2026514,
+    "padding": 7,
+    "next_number": 2026514
   },
   "membership": {
     "prefix": "WWE",
